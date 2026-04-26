@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reader Consulting</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  color: #222;
+}
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 0;
+}
+h1, h2 {
+  font-weight: 600;
+}
+.hero {
+  padding: 80px 0;
+}
+.hero h1 {
+  font-size: 40px;
+}
+.tagline {
+  font-style: italic;
+  margin-bottom: 20px;
+}
+.section {
+  border-top: 1px solid #ddd;
+}
+ul {
+  padding-left: 20px;
+}
+.contact {
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container hero">
+  <h1>Reader Consulting</h1>
+  <div class="tagline">Above the line.</div>
+  <p><strong>Fixing complex training systems.<br>Turning workforce data into operational confidence.</strong></p>
+  <p>Practical training, compliance and capability systems for high-risk, complex organisations.</p>
+</div>
+
+<div class="container section">
+  <h2>What I Do</h2>
+  <ul>
+    <li>Training Needs Analysis (TNA)</li>
+    <li>Training & competency frameworks</li>
+    <li>End-to-end compliance systems</li>
+    <li>Workforce capability reporting</li>
+    <li>System optimisation (INX, LMS)</li>
+  </ul>
+</div>
+
+<div class="container section">
+  <h2>The Reality</h2>
+  <p>Most organisations don’t have a training problem. They have fragmented systems, poor data visibility and training disconnected from real work.</p>
+</div>
+
+<div class="container section">
+  <h2>Experience</h2>
+  <p>25+ years across construction, mining and processing operations in Australia and internationally.</p>
+  <p>Specialising in scalable, compliant and practical workforce capability systems.</p>
+</div>
+
+<div class="container section">
+  <h2>How I Work</h2>
+  <ul>
+    <li>Direct engagement</li>
+    <li>Practical, site-aligned solutions</li>
+    <li>Built for adoption</li>
+  </ul>
+</div>
+
+<div class="container section">
+  <h2>Contact</h2>
+  <p class="contact">your@email.com</p>
+</div>
+
+</body>
+</html>
